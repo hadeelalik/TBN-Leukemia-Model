@@ -52,7 +52,7 @@ TB_Bnet <- function(fname){
     cat("Error in TB_Bnet, n is ", n, "\n" )
     stop()
     }
-  genes <-c("Notch","CX43","TLR","GTP","GEFS","BCRABL","GCSF","TLR4","IL2R","CD40","Ag","IL21R","IL4R","SHMT2","IL7R","BCR","VCAM1","Bcatenin","ROS","GSK3B","FOXO3a","ERK","NFkB","PI3K","CXCL12","CXCR4","CXCR7","VLA4","IL1","BCL6","Blimp1","Irf4","STAT6","Bach2","STAT3","RAG","Gfil","SPI1","FOXO1","EBF1","CEBPA","SPI1_2","RAS","SPL65","PAX5","JAK2","ETV6RUNX1","STAT5","IKZF1","TCF3")
+  genes <-c("Notch","CX43","TLR","GTP","GEFS","BCRABL","GCSF","TLR4","IL2R","CD40","Ag","IL21R","IL4R","SHMT2","IL7R","BCR","VCAM1","Bcatenin","ROS","GSK3B","FOXO3a","ERK","NFkB","PI3K","CXCL12","CXCR4","CXCR7","VLA4","IL1","BCL6","Blimp1","Irf4","STAT6","Bach2","STAT3","RAG","Gfil","SPI1","FOXO1","EBF1","CEBPA","SPI1_2","RAS","SLP65","PAX5","JAK2","ETV6RUNX1","STAT5","IKZF1","TCF3")
   st<- character()
   for (i in 14:n){
     non_zero_k <- which(M[i,] != 0)
